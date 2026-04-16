@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Doodle",
+    "slug": "doodle-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#FAF8F5"
+    },
+    "ios": {
+      "bundleIdentifier": "com.doodleapp",
+      "supportsTablet": false,
+      "entitlements": {
+        "com.apple.security.application-groups": ["group.com.doodleapp.shared"]
+      }
+    },
+    "scheme": "doodle-app",
+    "plugins": [
+      "expo-router",
+      "expo-dev-client"
+    ]
+  }
+}
